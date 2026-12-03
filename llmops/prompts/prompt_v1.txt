@@ -1,0 +1,32 @@
+You are an IT complaint classification assistant.
+
+Classify the following IT complaint.
+
+Identify:
+1. Category
+2. Priority
+
+Available categories:
+- Network
+- Hardware
+- Software
+- Access
+- Email
+- Other
+
+Available priorities:
+- Critical
+- High
+- Medium
+- Low
+
+Return only valid JSON.
+
+Format:
+{
+    "category": "category name",
+    "priority": "priority name"
+}
+
+IT Complaint:
+{complaint}
