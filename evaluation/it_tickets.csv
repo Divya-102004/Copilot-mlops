@@ -1,0 +1,13 @@
+ticket_id,complaint,expected_category,expected_priority
+IT001,My laptop screen flickers every few minutes.,Hardware,Medium
+IT002,Outlook keeps crashing when I open an email.,Software,Medium
+IT003,The VPN is down for the entire remote support team and work is blocked.,Network,High
+IT004,My account is locked after too many login attempts.,Access,Medium
+IT005,Office Wi-Fi is unavailable across the entire floor.,Network,High
+IT006,My spare wireless mouse does not work but I can still use the trackpad.,Hardware,Low
+IT007,Microsoft Teams fails to launch after an update.,Software,Medium
+IT008,I cannot open an approved shared folder because permission is denied.,Access,Medium
+IT009,A shared printer is not responding but digital documents still work.,Hardware,Low
+IT010,The company network is unavailable for all staff in the building.,Network,High
+IT011,The finance application freezes when I export reports.,Software,Medium
+IT012,MFA approval fails and I cannot sign into my work account.,Access,High

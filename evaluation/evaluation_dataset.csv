@@ -1,0 +1,6 @@
+complaint,expected_category,expected_priority
+"My laptop cannot connect to office Wi-Fi.",Network,High
+"Outlook is not sending or receiving emails.",Email,Medium
+"My laptop keyboard is not working.",Hardware,High
+"I forgot my password and cannot log in.",Access,High
+"The accounting application crashes when I open it.",Software,High
