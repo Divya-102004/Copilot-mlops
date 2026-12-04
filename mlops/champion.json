@@ -1,0 +1,6 @@
+{
+    "model_name": "Logistic-Regression",
+    "run_id": "6ff49f0f2caa44c2a7fde044aeb07be3",
+    "f1_score": 0.9861111111111112,
+    "model_uri": "runs:/6ff49f0f2caa44c2a7fde044aeb07be3/model"
+}
